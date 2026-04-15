@@ -1,0 +1,9 @@
+{
+  "value": 1.036585768063863,
+  "params": {
+    "k": 4,
+    "mamba_layers": 2,
+    "hidden": 192,
+    "diffusion_steps": 4
+  }
+}
